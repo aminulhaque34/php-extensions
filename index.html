@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PHP Modules & Extensions Encyclopedia | PHP মডিউল ও এক্সটেনশন</title>
+<style>
+:root{--bg:#f4f7fb;--panel:#fff;--ink:#17233b;--muted:#64748b;--line:#dce4ef;--blue:#2563eb;--navy:#101d35;--cyan:#0e7490;--green:#15803d;--amber:#b45309;--red:#b91c1c;--shadow:0 10px 30px #17233b12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(120deg,#101d35,#173b70 65%,#087e8b);color:#fff;padding:38px max(22px,calc((100vw - 1200px)/2))}
+header .top{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+h1{font-size:clamp(27px,4vw,43px);line-height:1.15;margin:20px 0 12px}header p{max-width:850px;color:#dbeafe;margin:0}
+button,select,input{font:inherit}button{cursor:pointer;border:0;border-radius:10px;padding:10px 15px;font-weight:650}
+.lang{background:#fff;color:#123}.primary{background:var(--blue);color:white}.ghost{background:#eaf1ff;color:#17418a}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);display:flex;gap:8px;overflow:auto;padding:10px max(18px,calc((100vw - 1200px)/2))}
+nav a{white-space:nowrap;color:#334155;text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600}nav a:hover{background:#eef4ff;color:var(--blue)}
+main{max-width:1200px;margin:28px auto;padding:0 18px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat,.panel,.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}
+.stat{padding:18px}.stat strong{display:block;font-size:27px;color:var(--blue)}.stat span{color:var(--muted);font-size:13px}
+section{margin:30px 0;scroll-margin-top:80px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;flex-wrap:wrap;margin-bottom:14px}
+h2{font-size:25px;margin:0 0 4px}h3{margin:0 0 8px;font-size:18px}.sub{color:var(--muted);margin:0}
+.panel{padding:20px}.diagram{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center}.stack{display:grid;gap:10px}.node{padding:14px;border:1px solid #b8c9e4;border-radius:12px;background:#f7faff;text-align:center}.node b{display:block;color:#17418a}.arrow{font-size:28px;color:var(--cyan);text-align:center}
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:10px;margin-bottom:15px}.filters input,.filters select{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink)}
+.results{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.card{padding:16px}.meta{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0}.tag{font-size:11px;padding:3px 8px;border-radius:30px;background:#eaf1ff;color:#214b91;font-weight:700}.tag.green{background:#e7f7ec;color:#166534}.tag.amber{background:#fff3d9;color:#92400e}.tag.red{background:#fee2e2;color:#991b1b}
+.card p{margin:6px 0;color:var(--muted)}.funcs{font:12px/1.8 ui-monospace,monospace;background:#f4f7fb;padding:9px 11px;border-radius:8px;overflow-wrap:anywhere;color:#243b61}
+table{width:100%;border-collapse:collapse;background:white;border-radius:12px;overflow:hidden}th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#edf3fb;color:#20395e}td{font-size:14px}
+.note{border-left:4px solid var(--amber);background:#fff8e8;padding:14px 16px;border-radius:8px;color:#70420b}.good{border-left-color:var(--green);background:#effaf2;color:#15552c}
+.code{background:#101d35;color:#e2e8f0;padding:14px;border-radius:10px;overflow:auto;font:13px/1.6 ui-monospace,monospace}
+footer{background:var(--navy);color:#dbeafe;padding:30px max(22px,calc((100vw - 1200px)/2));margin-top:40px}footer a{color:#93c5fd}
+small,.small{font-size:12px;color:var(--muted)}.hidden{display:none!important}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr 1fr}.diagram{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}}
+@media(max-width:560px){.grid,.results,.filters{grid-template-columns:1fr}header{padding:28px 18px}h2{font-size:22px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><div><b>PHP KNOWLEDGE BASE · DEVELOPER REFERENCE</b></div><button class="lang" id="langBtn" onclick="toggleLang()">বাংলা দেখুন / English</button></div>
+ <h1 data-en="PHP Modules & Extensions Encyclopedia" data-bn="PHP মডিউল ও এক্সটেনশন বিশ্বকোষ">PHP Modules & Extensions Encyclopedia</h1>
+ <p data-en="A bilingual, searchable guide to PHP core modules, bundled extensions, external-library extensions, PECL packages, key functions and version history — PHP 8.x back to PHP 3." data-bn="PHP Core Module, Built-in Extension, External Library Extension, PECL package, গুরুত্বপূর্ণ function এবং version history-এর দ্বিভাষিক গাইড — PHP 8.x থেকে PHP 3 পর্যন্ত।">A bilingual, searchable guide to PHP core modules, bundled extensions, external-library extensions, PECL packages, key functions and version history — PHP 8.x back to PHP 3.</p>
+</header>
+<nav><a href="#architecture" data-en="Architecture" data-bn="আর্কিটেকচার">Architecture</a><a href="#catalog" data-en="Extension catalog" data-bn="এক্সটেনশন তালিকা">Extension catalog</a><a href="#core" data-en="Core modules" data-bn="কোর মডিউল">Core modules</a><a href="#versions" data-en="Versions" data-bn="ভার্সন">Versions</a><a href="#functions" data-en="Function lookup" data-bn="ফাংশন খোঁজ">Function lookup</a><a href="#install" data-en="Install & check" data-bn="ইনস্টল ও পরীক্ষা">Install & check</a><a href="#sources" data-en="Sources" data-bn="তথ্যসূত্র">Sources</a></nav>
+<main>
+<div class="grid">
+ <div class="stat"><strong>8.x</strong><span data-en="Modern PHP series" data-bn="আধুনিক PHP সিরিজ">Modern PHP series</span></div>
+ <div class="stat"><strong>7.x</strong><span data-en="Legacy, unsupported" data-bn="পুরোনো, সাপোর্ট বন্ধ">Legacy, unsupported</span></div>
+ <div class="stat"><strong>5.x</strong><span data-en="Legacy, unsupported" data-bn="পুরোনো, সাপোর্ট বন্ধ">Legacy, unsupported</span></div>
+ <div class="stat"><strong>4.x / 3.x</strong><span data-en="Historical releases" data-bn="ঐতিহাসিক রিলিজ">Historical releases</span></div>
+</div>
+<section id="architecture">
+ <div class="section-head"><div><h2 data-en="PHP runtime architecture" data-bn="PHP রানটাইম আর্কিটেকচার">PHP runtime architecture</h2><p class="sub" data-en="How source code reaches PHP core, extensions and the operating system." data-bn="PHP source code কীভাবে Core, Extension এবং Operating System-এর সঙ্গে কাজ করে।">How source code reaches PHP core, extensions and the operating system.</p></div></div>
+ <div class="panel">
+  <div class="diagram">
+   <div class="stack"><div class="node"><b>PHP Application</b><span data-en="Your scripts · Laravel · WordPress" data-bn="আপনার স্ক্রিপ্ট · Laravel · WordPress">Your scripts · Laravel · WordPress</span></div><div class="node"><b>PHP SAPI</b><span>CLI · FPM · Apache module</span></div></div>
+   <div class="arrow">⇄</div>
+   <div class="stack"><div class="node"><b>PHP Engine + Core</b><span data-en="Zend Engine · Standard functions · SPL · Streams" data-bn="Zend Engine · Standard function · SPL · Streams">Zend Engine · Standard functions · SPL · Streams</span></div><div class="node"><b>PHP Extensions</b><span>PDO · mysqli · curl · GD · intl · mbstring · zip</span></div><div class="node"><b>Zend Extensions</b><span>OPcache · Xdebug · Zend-level tooling</span></div></div>
+  </div>
+  <p class="small" data-en="Extensions may be compiled into PHP or loaded as shared modules (.so/.dll). Availability depends on PHP build, OS packages and external libraries." data-bn="Extension PHP-এর সঙ্গে compile করা থাকতে পারে অথবা shared module (.so/.dll) হিসেবে load হতে পারে। PHP build, OS package এবং external library-এর ওপর availability নির্ভর করে।">Extensions may be compiled into PHP or loaded as shared modules (.so/.dll). Availability depends on PHP build, OS packages and external libraries.</p>
+ </div>
+</section>
+<section id="catalog">
+ <div class="section-head"><div><h2 data-en="Extension catalog" data-bn="এক্সটেনশন ক্যাটালগ">Extension catalog</h2><p class="sub" data-en="Search an extension, category, purpose or function. Function lists show commonly used API examples, not every API in the manual." data-bn="Extension, category, কাজ অথবা function দিয়ে খুঁজুন। Function তালিকায় গুরুত্বপূর্ণ API উদাহরণ দেওয়া হয়েছে, সব API নয়।">Search an extension, category, purpose or function. Function lists show commonly used API examples, not every API in the manual.</p></div></div>
+ <div class="filters"><input id="search" placeholder="Search: mysqli, json_encode, image..." oninput="render()"><select id="cat" onchange="render()"><option value="">All categories / সব</option><option>Database</option><option>Database / Cache</option><option>Math & numeric</option><option>Network</option><option>Text & Internationalization</option><option>Image & Media</option><option>Security</option><option>File & Archive</option><option>System</option><option>XML & Web Services</option><option>Core / Language</option><option>Debug & Performance</option></select><select id="ver" onchange="render()"><option value="">All PHP versions</option><option>8</option><option>7</option><option>5</option><option>4</option><option>3</option></select><button class="ghost" onclick="resetFilters()">Reset</button></div>
+ <div id="count" class="small"></div><div id="results" class="results"></div>
+</section>
+<section id="core">
+ <div class="section-head"><div><h2 data-en="PHP core modules (not optional extensions)" data-bn="PHP Core Module (ঐচ্ছিক Extension নয়)">PHP core modules (not optional extensions)</h2><p class="sub" data-en="These facilities are part of the PHP core build and normally cannot be disabled individually." data-bn="এই সুবিধাগুলো PHP Core-এর অংশ; সাধারণত আলাদাভাবে disable করা যায় না।">These facilities are part of the PHP core build and normally cannot be disabled individually.</p></div></div>
+ <div class="panel"><table><thead><tr><th>Module / Area</th><th>Purpose / কাজ</th><th>Selected functions / API</th></tr></thead><tbody id="coreRows"></tbody></table></div>
+</section>
+<section id="versions">
+ <div class="section-head"><div><h2 data-en="PHP version timeline & support" data-bn="PHP ভার্সন টাইমলাইন ও সাপোর্ট">PHP version timeline & support</h2></div></div>
+ <div class="note" data-en="As of 22 December 2026: PHP 8.6 is the newest branch listed by the official PHP support page; PHP 8.2 security support ends on 31 Dec 2026. Use a currently supported branch for production. PHP 8.1 and older branches are end-of-life." data-bn="২২ ডিসেম্বর ২০২৬ অনুযায়ী: PHP-এর অফিসিয়াল সাপোর্ট পেজে 8.6 নতুন branch হিসেবে রয়েছে; PHP 8.2-এর security support ৩১ ডিসেম্বর ২০২৬-এ শেষ হবে। Production-এ supported branch ব্যবহার করুন। PHP 8.1 ও তার আগের branch EOL।">As of 22 December 2026: PHP 8.6 is the newest branch listed by the official PHP support page; PHP 8.2 security support ends on 31 Dec 2026. Use a currently supported branch for production. PHP 8.1 and older branches are end-of-life.</div>
+ <div class="panel" style="margin-top:14px"><table><thead><tr><th>Family</th><th>Branches</th><th>Status (Dec 2026)</th><th>Notes</th></tr></thead><tbody>
+ <tr><td>PHP 8.x</td><td>8.2 · 8.3 · 8.4 · 8.5 · 8.6</td><td><span class="tag green">Supported</span></td><td>8.2 security support through 2026-12-31; 8.3 through 2027; 8.4 through 2028; 8.5 through 2029; 8.6 through 2030 (official schedule).</td></tr>
+ <tr><td>PHP 8.0–8.1</td><td>8.0 · 8.1</td><td><span class="tag red">EOL</span></td><td>Not supported by upstream PHP.</td></tr>
+ <tr><td>PHP 7.x</td><td>7.0 · 7.1 · 7.2 · 7.3 · 7.4</td><td><span class="tag red">EOL</span></td><td>Last branch 7.4; security support ended 2022.</td></tr>
+ <tr><td>PHP 5.x</td><td>5.0 · 5.1 · 5.2 · 5.3 · 5.4 · 5.5 · 5.6</td><td><span class="tag red">EOL</span></td><td>PHP 5.6.40 was final release; support ended 2018.</td></tr>
+ <tr><td>PHP 4.x</td><td>4.0 · 4.1 · 4.2 · 4.3 · 4.4</td><td><span class="tag red">Historical</span></td><td>Final PHP 4 release: 4.4.9.</td></tr>
+ <tr><td>PHP 3.x</td><td>3.0</td><td><span class="tag red">Historical</span></td><td>Released in 1998; not comparable to modern extension packaging.</td></tr>
+ </tbody></table></div>
+ <p class="small">PHP 6 was an abandoned development plan, not a normal released major version. See official PHP history.</p>
+</section>
+<section id="functions">
+ <div class="section-head"><div><h2 data-en="Function lookup: extension APIs" data-bn="Function Lookup: Extension API">Function lookup: extension APIs</h2><p class="sub" data-en="Choose an extension above to see its key functions. You can also search directly for a function name." data-bn="উপরের Extension নির্বাচন করে গুরুত্বপূর্ণ function দেখুন। Function-এর নাম দিয়েও সরাসরি search করতে পারবেন।">Choose an extension above to see its key functions. You can also search directly for a function name.</p></div></div>
+ <div class="panel"><p><b>Runtime discovery:</b></p><pre class="code">get_loaded_extensions();       // loaded PHP modules
+get_loaded_extensions(true);   // loaded Zend extensions
+extension_loaded('curl');      // is extension loaded?
+get_extension_funcs('curl');   // functions provided by extension
+phpversion();                  // PHP version
+phpinfo();                     // full configuration (protect this page!)</pre>
+ <p class="small">The actual function list depends on the exact PHP build and loaded extensions.</p></div>
+</section>
+<section id="install">
+ <div class="section-head"><div><h2 data-en="Install, enable and verify" data-bn="ইনস্টল, Enable এবং Verify">Install, enable and verify</h2></div></div>
+ <div class="panel">
+ <h3>Ubuntu / Debian examples</h3>
+ <pre class="code">sudo apt update
+sudo apt install php8.4-cli php8.4-common php8.4-mysql php8.4-curl
+sudo apt install php8.4-gd php8.4-mbstring php8.4-xml php8.4-zip
+php -m
+php --ri mysqli
+php -i | grep -i "Loaded Configuration File"</pre>
+ <h3>php.ini</h3><pre class="code">; Example: enable a shared extension (only if installed)
+extension=curl
+extension=mysqli
+; Zend extension example
+zend_extension=opcache</pre>
+ <div class="note">Do not copy extension directives blindly. On Ubuntu, package installation commonly enables modules automatically. Restart the correct service (Apache or PHP-FPM) after configuration changes. CLI and web-server PHP may use different versions/configuration files.</div>
+ <h3>Useful diagnostic script</h3><pre class="code">&lt;?php
+echo 'PHP: ' . PHP_VERSION . PHP_EOL;
+print_r(get_loaded_extensions());
+foreach (['curl','mysqli','pdo_mysql','gd','mbstring','intl','zip'] as $ext) {
+    printf("%-12s %s\n", $ext, extension_loaded($ext) ? 'loaded' : 'missing');
+}
+?&gt;</pre>
+ </div>
+</section>
+<section id="sources">
+ <div class="section-head"><div><h2 data-en="Official references & accuracy notes" data-bn="অফিসিয়াল তথ্যসূত্র ও নির্ভুলতার নোট">Official references & accuracy notes</h2></div></div>
+ <div class="panel">
+ <ul>
+ <li><a href="https://www.php.net/manual/en/extensions.membership.php" target="_blank" rel="noopener">PHP Manual — Extension categories and membership</a></li>
+ <li><a href="https://www.php.net/manual/en/get-loaded-extensions.php" target="_blank" rel="noopener">PHP Manual — get_loaded_extensions()</a></li>
+ <li><a href="https://www.php.net/manual/en/function.get-extension-funcs.php" target="_blank" rel="noopener">PHP Manual — get_extension_funcs()</a></li>
+ <li><a href="https://www.php.net/supported-versions.php" target="_blank" rel="noopener">PHP — Supported versions</a></li>
+ <li><a href="https://www.php.net/eol.php" target="_blank" rel="noopener">PHP — Unsupported branches / EOL</a></li>
+ <li><a href="https://www.php.net/history.php" target="_blank" rel="noopener">PHP Manual — History of PHP</a></li>
+ </ul>
+ <p class="note">Compatibility labels in this reference are family-level guidance, not a promise that every extension build works on every minor release. Extension APIs and availability change; verify against the exact PHP minor version, OS package repository and extension release. PECL packages are maintained independently and may have different compatibility windows.</p>
+ </div>
+</section>
+</main>
+<footer><b>PHP Modules & Extensions Encyclopedia</b><p>HTML · CSS · JavaScript | English + বাংলা | Educational developer reference</p><small>Version-aware reference. For production systems, always verify current upstream documentation and security support.</small></footer>
+<script>
+const data = [
+['BCMath','Math & numeric','Arbitrary-precision arithmetic','bcadd(), bcsub(), bcmul(), bcdiv(), bccomp(), bcscale()','Bundled','8,7,5','Requires BCMath extension enabled/installed.'],
+['Bzip2','File & Archive','Read and write bzip2 compressed files','bzopen(), bzread(), bzwrite(), bzclose(), bzerrno()','External library','8,7,5','Uses libbz2.'],
+['Calendar','Core / Language','Gregorian, Julian and other calendar conversions','cal_days_in_month(), cal_from_jd(), cal_to_jd(), easter_date()','Bundled','8,7,5','Calendar calculations.'],
+['Ctype','Text & Internationalization','Character-type checks','ctype_alpha(), ctype_digit(), ctype_alnum(), ctype_space(), ctype_xdigit()','Bundled','8,7,5','Locale-sensitive character classification.'],
+['cURL','Network','Transfer data using URL syntax and many protocols','curl_init(), curl_setopt(), curl_exec(), curl_getinfo(), curl_error(), curl_close()','External library','8,7,5','Uses libcurl; PHP 8 uses object-oriented CurlHandle.'],
+['Date/Time','Core / Language','Date, time, timezone and interval handling','date(), time(), strtotime(), DateTime, DateTimeImmutable, DateInterval, date_default_timezone_set()','Core','8,7,5,4','Core functionality; API details vary in old PHP.'],
+['DBA','Database','Database abstraction for key/value databases','dba_open(), dba_fetch(), dba_insert(), dba_replace(), dba_delete(), dba_close()','Bundled','8,7,5','Backend availability depends on build.'],
+['DOM','XML & Web Services','DOM tree API for HTML/XML documents','DOMDocument, DOMNode, DOMElement, loadXML(), saveXML(), getElementById()','External library','8,7,5','Uses libxml; PHP 8 class-based API.'],
+['Exif','Image & Media','Read metadata from image files','exif_read_data(), exif_thumbnail(), exif_imagetype()','Bundled','8,7,5','Primarily image metadata; build support required.'],
+['FFI','System','Foreign Function Interface to native C libraries','FFI::cdef(), FFI::load(), FFI::new(), FFI::cast(), FFI::addr()','Bundled','8','Introduced in PHP 7.4; configuration restrictions matter.'],
+['Fileinfo','File & Archive','Detect file MIME type and properties','finfo_open(), finfo_file(), finfo_buffer(), mime_content_type()','Bundled','8,7,5','Uses magic database.'],
+['Filter','Security','Validate and sanitize data','filter_var(), filter_input(), filter_var_array(), filter_input_array()','Bundled','8,7,5','Validation is not a substitute for context-aware output escaping.'],
+['FTP','Network','FTP and FTPS client operations','ftp_connect(), ftp_login(), ftp_get(), ftp_put(), ftp_nlist(), ftp_close()','Bundled','8,7,5','Protocol/server support varies.'],
+['GD','Image & Media','Create, edit and output raster images','imagecreate(), imagecreatetruecolor(), imagepng(), imagejpeg(), imagewebp(), imagescale(), imagedestroy()','Bundled','8,7,5','Build options determine formats such as WebP/AVIF.'],
+['Gettext','Text & Internationalization','Application translation catalog support','gettext(), _(), dgettext(), ngettext(), bindtextdomain(), textdomain()','External library','8,7,5','Requires gettext library.'],
+['GMP','Math & numeric','Arbitrary-precision integer arithmetic','gmp_init(), gmp_add(), gmp_mul(), gmp_div_q(), gmp_strval(), gmp_pow()','External library','8,7,5','Uses GNU Multiple Precision library.'],
+['Hash','Security','Hashing and message authentication','hash(), hash_file(), hash_hmac(), hash_equals(), hash_init(), hash_update()','Core','8,7,5','Core hash API; algorithms depend on build.'],
+['iconv','Text & Internationalization','Character-set conversion','iconv(), iconv_strlen(), iconv_substr(), iconv_mime_encode(), iconv_mime_decode()','Bundled','8,7,5','Character encoding conversion.'],
+['IMAP','Network','Access IMAP, POP3 and NNTP mailboxes','imap_open(), imap_search(), imap_fetchbody(), imap_headers(), imap_close()','PECL / separate package','8,7,5','Availability changed in PHP 8.4; package separately and verify compatibility.'],
+['intl','Text & Internationalization','Unicode, locale, collation, formatting and transliteration','IntlDateFormatter, NumberFormatter, Collator, Normalizer, transliterator_transliterate()','Bundled','8,7,5','Uses ICU library.'],
+['JSON','Core / Language','Encode and decode JSON','json_encode(), json_decode(), json_last_error(), json_validate()','Core','8,7,5','json_validate() is PHP 8.3+. JSON extension is standard in modern PHP.'],
+['LDAP','Network','Connect to directory services','ldap_connect(), ldap_bind(), ldap_search(), ldap_get_entries(), ldap_unbind()','External library','8,7,5','Requires LDAP client library.'],
+['LibXML','XML & Web Services','Shared XML parser library interface','libxml_use_internal_errors(), libxml_get_errors(), libxml_clear_errors(), libxml_get_last_error()','External library','8,7,5','Underlying library for DOM/SimpleXML/XMLReader.'],
+['mbstring','Text & Internationalization','Multibyte-aware string operations','mb_strlen(), mb_substr(), mb_strtolower(), mb_detect_encoding(), mb_convert_encoding(), mb_internal_encoding()','Bundled','8,7,5','Important for UTF-8/Bangla text handling.'],
+['Memcached','Database / Cache','Distributed memory object caching','Memcached, add(), get(), set(), delete(), increment(), getStats()','PECL','8,7,5','Requires libmemcached; package compatibility varies.'],
+['MongoDB','Database','MongoDB client driver','MongoDB\\Client, selectDatabase(), selectCollection(), find(), insertOne(), updateOne()','PECL','8,7,5','Install mongodb extension plus Composer library mongodb/mongodb.'],
+['MySQLi','Database','MySQL-specific database access','mysqli_connect(), mysqli_query(), mysqli_prepare(), mysqli_fetch_assoc(), mysqli_begin_transaction()','External library','8,7,5','MySQL Native Driver/client configuration.'],
+['MySQL PDO','Database','PDO driver for MySQL','new PDO("mysql:..."), PDO::prepare(), PDOStatement::execute(), fetch(), lastInsertId()','External library','8,7,5','Extension name pdo_mysql; PDO itself is separate.'],
+['OPcache','Debug & Performance','Opcode caching and optimization','opcache_get_status(), opcache_reset(), opcache_compile_file(), opcache_invalidate()','Zend extension','8,7,5','Enable with zend_extension; production settings differ.'],
+['OpenSSL','Security','TLS, encryption, signatures and certificate handling','openssl_encrypt(), openssl_decrypt(), openssl_sign(), openssl_verify(), openssl_x509_parse()','External library','8,7,5','Uses OpenSSL; use modern authenticated encryption.'],
+['Password Hashing','Security','Secure password hashing and verification','password_hash(), password_verify(), password_needs_rehash(), password_get_info()','Core','8,7,5','Prefer PASSWORD_DEFAULT/Argon2id when supported.'],
+['PCRE','Text & Internationalization','Perl-compatible regular expressions','preg_match(), preg_match_all(), preg_replace(), preg_split(), preg_quote()','Core','8,7,5','Core regex support.'],
+['PDO','Database','Common database abstraction layer','new PDO(), PDO::prepare(), PDO::query(), PDOStatement::execute(), fetch(), beginTransaction()','Bundled','8,7,5','Needs a driver such as pdo_mysql or pdo_pgsql.'],
+['PDO PostgreSQL','Database','PDO driver for PostgreSQL','PDO("pgsql:..."), prepare(), execute(), fetch(), beginTransaction()','External library','8,7,5','Extension name pdo_pgsql.'],
+['PDO SQLite','Database','PDO driver for SQLite','PDO("sqlite:..."), prepare(), execute(), fetch(), query()','External library','8,7,5','Extension name pdo_sqlite.'],
+['Phar','File & Archive','PHP archive packaging','Phar, PharData, Phar::buildFromDirectory(), Phar::extractTo()','Bundled','8,7,5','Archive execution may be restricted by configuration.'],
+['POSIX','System','POSIX process and system information','posix_getpid(), posix_getuid(), posix_getpwuid(), posix_getgrgid(), posix_kill()','Bundled','8,7,5','Typically Unix-like systems.'],
+['Readline','System','Interactive command-line input','readline(), readline_add_history(), readline_read_history(), readline_write_history()','External library','8,7,5','CLI-oriented; library/build dependent.'],
+['Redis','Database / Cache','Redis key-value store client','Redis, connect(), get(), set(), del(), hGetAll(), lPush(), publish()','PECL','8,7,5','Install separately; phpredis API.'],
+['Reflection','Core / Language','Inspect classes, methods, properties and parameters','ReflectionClass, ReflectionMethod, ReflectionProperty, ReflectionFunction, getAttributes()','Core','8,7,5','Core introspection API.'],
+['Sessions','Core / Language','Persist user state across requests','session_start(), session_id(), session_name(), session_regenerate_id(), session_destroy()','Bundled','8,7,5,4','Session handling changed over PHP history.'],
+['SimpleXML','XML & Web Services','Read XML as easy-to-use objects','simplexml_load_string(), simplexml_load_file(), asXML(), xpath()','External library','8,7,5','Uses libxml.'],
+['SOAP','XML & Web Services','SOAP client and server support','SoapClient, SoapServer, __soapCall(), __getFunctions(), __getTypes()','External library','8,7,5','Requires libxml; SOAP service interoperability varies.'],
+['Sockets','Network','Low-level socket communication','socket_create(), socket_connect(), socket_bind(), socket_listen(), socket_read(), socket_write()','Bundled','8,7,5','Low-level networking; requires OS permissions.'],
+['Sodium','Security','Modern cryptographic primitives','sodium_crypto_secretbox(), sodium_crypto_box(), sodium_crypto_sign_detached(), sodium_memzero()','Bundled','8,7,5','Bundled since PHP 7.2; earlier versions used PECL/libsodium.'],
+['SPL','Core / Language','Standard data structures and iterators','ArrayObject, SplFileObject, SplQueue, SplStack, RecursiveIteratorIterator, spl_autoload_register()','Core','8,7,5','Standard PHP Library.'],
+['SQLite3','Database','SQLite database API','new SQLite3(), query(), prepare(), SQLite3Result::fetchArray(), close()','Bundled','8,7,5','Separate from PDO SQLite driver.'],
+['XML Parser','XML & Web Services','Event-based XML parsing','xml_parser_create(), xml_parse(), xml_set_element_handler(), xml_parse_into_struct()','External library','8,7,5','Uses expat/libxml build support.'],
+['XMLReader','XML & Web Services','Streaming pull parser for XML','XMLReader::open(), read(), next(), getAttribute(), close()','External library','8,7,5','Memory-efficient streaming parser.'],
+['XMLWriter','XML & Web Services','Generate XML documents','XMLWriter::openMemory(), startElement(), writeAttribute(), text(), endElement(), outputMemory()','External library','8,7,5','Uses libxml.'],
+['XSL','XML & Web Services','XSLT transformations','XSLTProcessor, importStylesheet(), transformToXml(), transformToDoc()','External library','8,7,5','Requires libxslt/libxml.'],
+['Zip','File & Archive','Read and create ZIP archives','ZipArchive, open(), addFile(), addFromString(), getNameIndex(), extractTo(), close()','External library','8,7,5','Uses libzip.'],
+['Zlib','File & Archive','Compression and gzip streams','gzopen(), gzread(), gzwrite(), gzencode(), gzdecode(), gzcompress(), gzuncompress()','Bundled','8,7,5','Compression support.'],
+['Xdebug','Debug & Performance','Debugging, stack traces, profiling and coverage','xdebug_break(), xdebug_info(), xdebug_start_trace(), xdebug_get_code_coverage()','PECL / Zend extension','8,7,5','Install matching build; development only, not production by default.'],
+['Imagick','Image & Media','ImageMagick image processing','new Imagick(), readImage(), resizeImage(), cropImage(), setImageFormat(), writeImage()','PECL','8,7,5','Requires ImageMagick; binary compatibility matters.'],
+['APCu','Database / Cache','In-process user cache','apcu_store(), apcu_fetch(), apcu_delete(), apcu_clear_cache(), apcu_cache_info()','PECL','8,7,5','Per-process/shared-memory cache depending on SAPI.'],
+['XML-RPC','XML & Web Services','XML-RPC client/server (legacy)','xmlrpc_encode_request(), xmlrpc_decode(), xmlrpc_server_create()','Removed / external legacy','5','Removed from PHP core in PHP 8.0; use maintained alternatives.'],
+['mysql (old)','Database','Old original MySQL extension','mysql_connect(), mysql_query(), mysql_fetch_assoc(), mysql_close()','Removed legacy','5','Deprecated PHP 5.5; removed PHP 7.0. Do not use.'],
+['ereg (old)','Text & Internationalization','POSIX regular expression functions','ereg(), eregi(), ereg_replace(), split()','Removed legacy','4,5','Deprecated in PHP 5.3; removed PHP 7.0. Use PCRE preg_*().'],
+['mcrypt (old)','Security','Legacy encryption library interface','mcrypt_encrypt(), mcrypt_decrypt(), mcrypt_create_iv(), mcrypt_module_open()','PECL / removed legacy','5,7','Deprecated PHP 7.1; removed core PHP 7.2; PECL package is obsolete. Avoid for new systems.']
+];
+const core = [
+['Arrays','Array operations','array_map(), array_filter(), array_reduce(), array_merge(), array_column()'],
+['Strings','String processing','strlen(), substr(), strpos(), str_replace(), trim(), sprintf()'],
+['Filesystem','Files and directories','file_get_contents(), file_put_contents(), fopen(), fread(), fwrite(), scandir()'],
+['Streams','Stream abstraction','stream_context_create(), stream_get_contents(), stream_wrapper_register()'],
+['Program execution','Process execution','exec(), system(), passthru(), proc_open(), escapeshellarg()'],
+['Error handling','Errors and exceptions','set_error_handler(), error_reporting(), trigger_error(), set_exception_handler()'],
+['Hash & random','Hashing and secure random','hash(), random_bytes(), random_int()'],
+['Output control','Buffer and output handling','ob_start(), ob_get_clean(), flush(), header()'],
+['Variable handling','Inspect and manipulate values','isset(), empty(), is_array(), gettype(), serialize(), unserialize()'],
+['Reflection / SPL','Introspection and data structures','ReflectionClass, ArrayIterator, SplFileInfo, spl_autoload_register()'],
+['JSON','JSON serialization','json_encode(), json_decode(), json_last_error()'],
+['PCRE','Regular expressions','preg_match(), preg_replace(), preg_split()']
+];
+const versions = {8:'PHP 8.x (minor versions differ)',7:'PHP 7.x (legacy)',5:'PHP 5.x (legacy)',4:'PHP 4.x (historical)',3:'PHP 3.x (historical)'};
+let lang='en';
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function render(){
+ const q=document.getElementById('search').value.toLowerCase(), c=document.getElementById('cat').value, v=document.getElementById('ver').value;
+ const rows=data.filter(x=>(!c||x[1]===c)&&(!v||x[5].split(',').includes(v))&&x.join(' ').toLowerCase().includes(q));
+ document.getElementById('count').textContent=`${rows.length} matching entries / মিলেছে`;
+ document.getElementById('results').innerHTML=rows.map(x=>`<article class="card"><h3>${esc(x[0])}</h3><div class="meta"><span class="tag">${esc(x[1])}</span><span class="tag">${esc(x[4])}</span><span class="tag ${x[5].includes('8')?'green':'red'}">${esc(x[5].split(',').map(n=>n+'.x').join(' · '))}</span></div><p>${esc(x[2])}</p><div class="funcs">${esc(x[3])}</div><p class="small">${esc(x[6])}</p></article>`).join('')||'<div class="panel">No matching extension. / কোনো ফল পাওয়া যায়নি।</div>';
+}
+function resetFilters(){document.getElementById('search').value='';document.getElementById('cat').value='';document.getElementById('ver').value='';render();}
+function toggleLang(){lang=lang==='en'?'bn':'en';document.documentElement.lang=lang;document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[lang]);document.getElementById('langBtn').textContent=lang==='en'?'বাংলা দেখুন / English':'Switch to English / ইংরেজি';document.getElementById('search').placeholder=lang==='en'?'Search: mysqli, json_encode, image...':'খুঁজুন: mysqli, json_encode, image...';}
+document.getElementById('coreRows').innerHTML=core.map(x=>`<tr><td><b>${esc(x[0])}</b></td><td>${esc(x[1])}</td><td><code>${esc(x[2])}</code></td></tr>`).join('');
+render();
+</script>
+</body></html>
